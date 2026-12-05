@@ -5,7 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4e91a729-1a4c-49d7-82e7-ec17c29842f3" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/Fundamentals.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Fundamentals.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/use_system_module.py" beforeDir="false" afterPath="$PROJECT_DIR$/use_system_module.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,61 +27,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.8374281854095118" />
-      <entry key="MS500" value="3.741191141417221" />
-      <entry key="S2" value="4.885712039101856" />
-      <entry key="S5" value="7.26998545521652" />
-      <entry key="S10" value="11.177860780136843" />
-      <entry key="S30" value="17.536530450225204" />
-      <entry key="S60" value="20.84424072944333" />
-      <entry key="M2" value="27.189976381676836" />
-      <entry key="M5" value="56.301630812221404" />
-      <entry key="M10" value="106.79779424806085" />
-      <entry key="M15" value="144.94897641015876" />
-      <entry key="M30" value="208.69613930441247" />
-      <entry key="H1" value="256.6005737717985" />
-      <entry key="H2" value="286.368654885987" />
-      <entry key="H4" value="303.0220818517098" />
-      <entry key="D1" value="317.90664819347" />
-      <entry key="W1" value="320.55564718287025" />
+      <entry key="MS100" value="1.0000002811196944" />
+      <entry key="MS500" value="1.1621608742058025" />
+      <entry key="S2" value="3.2292660969228044" />
+      <entry key="S5" value="6.3116219868500005" />
+      <entry key="S10" value="10.554445889027422" />
+      <entry key="S30" value="17.64278272192303" />
+      <entry key="S60" value="21.30613246841527" />
+      <entry key="M2" value="27.836717698075315" />
+      <entry key="M5" value="57.00788870089532" />
+      <entry key="M10" value="107.51883221674719" />
+      <entry key="M15" value="145.69645630987182" />
+      <entry key="M30" value="209.51427205736528" />
+      <entry key="H1" value="257.4887427347797" />
+      <entry key="H2" value="287.3062458406968" />
+      <entry key="H4" value="303.98906086814947" />
+      <entry key="D1" value="318.9008741000358" />
+      <entry key="W1" value="321.55481543256326" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="5.922283407614362E-193" />
-      <entry key="S2" value="9.370745520327117E-49" />
-      <entry key="S5" value="8.032903886196015E-20" />
-      <entry key="S10" value="3.8771081219190764E-10" />
-      <entry key="S30" value="0.0011484244746184681" />
-      <entry key="S60" value="0.04789266120474448" />
-      <entry key="M2" value="0.3154187857159612" />
-      <entry key="M5" value="1.225955214256202" />
-      <entry key="M10" value="2.9065635647652046" />
-      <entry key="M15" value="4.668514623563908" />
-      <entry key="M30" value="8.590149037208779" />
-      <entry key="H1" value="12.252442500379834" />
-      <entry key="H2" value="14.799758518166936" />
-      <entry key="H4" value="16.308170549975742" />
-      <entry key="D1" value="17.704329843316945" />
-      <entry key="W1" value="17.957412621451553" />
+      <entry key="MS500" value="2.5669970294793967E-194" />
+      <entry key="S2" value="4.275709481886839E-49" />
+      <entry key="S5" value="5.869028096824549E-20" />
+      <entry key="S10" value="3.3140169201795197E-10" />
+      <entry key="S30" value="0.0010898951225194221" />
+      <entry key="S60" value="0.046656279559982146" />
+      <entry key="M2" value="0.3113207893271045" />
+      <entry key="M5" value="1.2195590465461066" />
+      <entry key="M10" value="2.898971452195109" />
+      <entry key="M15" value="4.660381459673205" />
+      <entry key="M30" value="8.582663193137444" />
+      <entry key="H1" value="12.247102670734522" />
+      <entry key="H2" value="14.796533169359082" />
+      <entry key="H4" value="16.306393412717828" />
+      <entry key="D1" value="17.70400828208101" />
+      <entry key="W1" value="17.957366027097056" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.7491009828256987" />
-      <entry key="MS500" value="3.703969077525439" />
-      <entry key="S2" value="4.873681109535792" />
-      <entry key="S5" value="7.263251055439804" />
-      <entry key="S10" value="11.172991438375304" />
-      <entry key="S30" value="17.533875327943207" />
-      <entry key="S60" value="20.882179324896924" />
-      <entry key="M2" value="27.48718809014794" />
-      <entry key="M5" value="57.502121459549585" />
-      <entry key="M10" value="109.67487502332398" />
-      <entry key="M15" value="149.58765185018848" />
-      <entry key="M30" value="217.26116970154777" />
-      <entry key="H1" value="268.8360090193808" />
-      <entry key="H2" value="301.1584111919508" />
-      <entry key="H4" value="319.3248142413339" />
-      <entry key="D1" value="335.6100048586132" />
-      <entry key="W1" value="338.512919056569" />
+      <entry key="MS100" value="4.206022496669447E-7" />
+      <entry key="MS500" value="0.2038922121363805" />
+      <entry key="S2" value="2.680059335635987" />
+      <entry key="S5" value="6.0373251445010405" />
+      <entry key="S10" value="10.405048899180068" />
+      <entry key="S30" value="17.589298005878213" />
+      <entry key="S60" value="21.31727597260586" />
+      <entry key="M2" value="28.11707572142164" />
+      <entry key="M5" value="58.196898743499005" />
+      <entry key="M10" value="110.38578583221035" />
+      <entry key="M15" value="150.3253084388105" />
+      <entry key="M30" value="218.070967054756" />
+      <entry key="H1" value="269.71840974721204" />
+      <entry key="H2" value="302.0925610451308" />
+      <entry key="H4" value="320.2899077409218" />
+      <entry key="D1" value="336.6038910587604" />
+      <entry key="W1" value="339.51203811755846" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -101,6 +104,7 @@
     "Python.getenv.executor": "Run",
     "Python.use_os_module.executor": "Run",
     "Python.use_system_module.executor": "Run",
+    "Python.working_with_lists.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -109,6 +113,7 @@
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/leomarqz/Desktop/Learn/PySpace/python-fundamentals",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -133,9 +138,9 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -155,14 +160,13 @@
         <env name=" JAVA_HOME_II" value="Test" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="SDK_NAME" value="~\PycharmProjects\Fundamentals\.venv" />
       <option name="WORKING_DIRECTORY" value="" />
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/use_os_module.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -185,9 +189,9 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/use_os_module.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -199,8 +203,8 @@
     </configuration>
     <list>
       <item itemvalue="Python.getenv" />
-      <item itemvalue="Python.use_os_module" />
       <item itemvalue="Python.app" />
+      <item itemvalue="Python.use_os_module" />
     </list>
     <recent_temporary>
       <list>
@@ -212,7 +216,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
       </set>
     </attachedChunks>
   </component>
@@ -225,6 +229,8 @@
       <updated>1790746675730</updated>
       <workItem from="1790829898461" duration="98000" />
       <workItem from="1791350195157" duration="3307000" />
+      <workItem from="1796239210104" duration="40000" />
+      <workItem from="1796239325492" duration="1233000" />
     </task>
     <servers />
   </component>
@@ -235,5 +241,6 @@
     <SUITE FILE_PATH="coverage/Fundamentals$getenv.coverage" NAME="getenv Coverage Results" MODIFIED="1791353455906" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
     <SUITE FILE_PATH="coverage/Fundamentals$use_os_module.coverage" NAME="use_os_module Coverage Results" MODIFIED="1791353190118" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Fundamentals$use_system_module.coverage" NAME="use_system_module Coverage Results" MODIFIED="1791351199112" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/python_fundamentals$working_with_lists.coverage" NAME="working_with_lists Coverage Results" MODIFIED="1796240532180" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

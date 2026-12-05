@@ -13,4 +13,4 @@ if data_input.strip() == '':
 
 sys.stdout.write("Your input is: {}\n".format(data_input) )
 
-sys.exit(0)
+sys.exit(0) 
