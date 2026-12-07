@@ -1,4 +1,5 @@
 
+from algorithms.bubble import bubble_sort_optimized, bubble_sort
 from algorithms.reverse_list import reverse
 
 products: list[str] = [''] * 5 
@@ -11,14 +12,9 @@ products[4] = 'Laptop HP ProBook 450 G8'
 
 def main()->None:
     
-    print('Original Products:')
-    print(products)
-    
-    print('Applying reverse function...')
-    reverse(products)
-    
-    print('Reversed Products:')
-    print(products)
+    print(f'Original Products: {products}')
+    print(f'Sorted Products: {bubble_sort_optimized(products)}')
+    print(f'Reversed Products: {reverse(products)}')
 
 if __name__ == '__main__':
 
